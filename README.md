@@ -18,3 +18,6 @@ To respect research privacy, this repository contains the execution and compilat
 The provided scripts demonstrate the professional HPC workflow used in this research:
 - comp.sh: Compiler flags for nvfortran and ifort, detailing library linking and optimization levels
 - go.sh: SQUID Supercomputer jobscripts (Scheduler configuration) for requesting A100 GPU nodes and configuring thread affinity
+
+Note on Source Code Availability: 
+The core Navier-Stokes solver utilized in this research is a proprietary, in-house legacy codebase developed in Laboratory. To respect research privacy and intellectual property, the full source code is not publicly hosted. However, I have included a representative subroutine—the Riemann Solver—to demonstrate the optimization and parallelization workflow implemented during my research.
